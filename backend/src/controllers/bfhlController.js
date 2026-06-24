@@ -11,8 +11,9 @@ function processGraph(req, res, next) {
 
     // Fetch env values
     const userId = "ravjotkaur_ddmmyyyy";
-    const emailId = process.env.EMAIL_ID || "REPLACE_WITH_ENV_VALUE";
-    const rollNumber = process.env.ROLL_NUMBER || "REPLACE_WITH_ENV_VALUE";
+    const emailId = process.env.EMAIL_ID || "ravjot1420.be23@chitkarauniveristy.edu.in";
+    const rollNumber = process.env.ROLL_NUMBER || "2311981420";
+
 
     res.json({
       user_id: userId,
