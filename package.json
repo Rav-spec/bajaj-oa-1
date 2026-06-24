@@ -1,0 +1,16 @@
+{
+  "name": "chitkara-challenge-root",
+  "version": "1.0.0",
+  "description": "Root workspace for Chitkara Full Stack Engineering Challenge",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "test": "npm test -w backend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
